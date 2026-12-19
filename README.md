@@ -24,7 +24,7 @@
        
 <details>
   <summary>ᥬᩤ</summary>
-  @MR-GRAVE-PUPPY (main) 
+  @MR-GRAVE-PUPPY  
 </details>
                 
         
