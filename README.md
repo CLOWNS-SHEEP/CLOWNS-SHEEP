@@ -16,9 +16,9 @@
   <table>
     <tr>
       <td>
-♡ 
-        ◜ 　🧸 ◞ 2010 ◞ ɑr໐𝖼ᧉ + bꪱ <br>
-　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ .  <br> 
-             　 ◜   hᧉ / ɑոყ  ˖ ꪱոt / 𝖼+h ໐k   <br>
-        <br>
-        <a href="https://pronouns.cc/@rainbowbridge"target="_blank">🌈 :</a> <a href="https://avoidment.straw.page"target="_blank">🖍️ :</a> <a href="https://x.com/impresstheking?s=11"target="_blank">💭</a> <br>
+❥
+        ◜ 　🐏  𝖿𝖾𝗅 / 𝖻𝗋𝖺𝗇𝗓𝗒 / 𝗌𝗁𝖾𝖾𝗉
+        
+　     　.　ꮽ᱖  𝗌𝗉𝖺𝗆 𝖺𝖼𝖼 +  𝖻𝗅𝗈𝖼𝗄 𝗂𝖿 𝗐𝖺𝗇𝗍𝖾𝖽  <br> 
+                
+        
