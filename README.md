@@ -17,8 +17,14 @@
     <tr>
       <td>
 ❥
-        ◜ 　🐏  𝖿𝖾𝗅 / 𝖻𝗋𝖺𝗇𝗓𝗒 / 𝗌𝗁𝖾𝖾𝗉
-        
-　     　.　ꮽ᱖  𝗌𝗉𝖺𝗆 𝖺𝖼𝖼 +  𝖻𝗅𝗈𝖼𝗄 𝗂𝖿 𝗐𝖺𝗇𝗍𝖾𝖽  <br> 
+        ◜ 　🐏  fᥱᥣ / brᥲᥒzy / ᥉hᥱᥱρ <br>
+        ◠  hᥱ/hι꧑ + ft꧑ <br>
+      
+　     　.　ꮽ᱖ ᥉ρᥲ꧑ ᥲᥴᥴ ! bᥣ᥆ᥴk ιf ᥕᥲᥒtᥱd 🃏 <br> 
+       
+<details>
+  <summary>ᥬᩤ</summary>
+  @MR-GRAVE-PUPPY (main) 
+</details>
                 
         
